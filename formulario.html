@@ -1,0 +1,94 @@
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <form action="formulario.php" method="get">
+    <h1>Formulario de informacion</h1>
+    <fieldset>
+        <legend>Sus datos</legend>
+
+        <p>
+        <label for="Nombre y apellidos">Nombre y apellido</label>
+        <input type="text" id="nombre-apellidos" maxlength="50" name="nombre-apellidos">
+        </p>
+
+        <p>
+        <label for="Contraseña">Contraseña</label>
+        <input type="password" id="contra" maxlength="8" name="contraseña">
+        </p>
+
+                <p>
+        <label for="usuario">Usuario</label>
+        <input type="text" id="usuario" value="usuario" disabled name="anonimo">
+        </p>
+
+        <p>Nivel:</p>
+
+        <input type="radio" name="Nivel" id="profesional"><label for="profesional">Profesional</label>
+
+        <p></p>
+
+        <input type="radio" name="Nivel" id="avanzado" checked><label for="avanzado">Avanzado</label>
+
+        <p></p>
+
+        <input type="radio" name="nivel" id="principiante"><label for="principiante">Principiante</label>
+
+    </fieldset>
+
+        <p>
+
+        <label for="nacionalidad">Nacionalidad</label>
+            <select name="nacionalidad" id="nacionalidad">
+                <option value="esp" selected>España</option>
+                <option value="po">Portugal</option>
+                <option value="fr">Francia</option>
+                <option value="uk">Reino Unido</option>
+            </select>
+
+            </p>
+
+            <p>
+                <label for="descripcion">descripcion:</label>
+            </p>
+
+            <p>
+                <textarea name="descripcion" id="descripcion" cols="40" rows="5"></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" name="informacion" id="informacion" checked>
+                <label for="informacion">Deseo recibir Información sobre ofertas</label>
+            </p>
+
+            <p>
+                <input type="checkbox" name="leido" id="leido">
+                <label for="leido">Declaro haber leído la política de protección de datos</label>
+            </p>
+
+            <p>
+                <label for="foto">Adjuntar foto</label>
+                <input type="file" name="foto" id="foto">
+            </p>
+
+            <p>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Reiniciar formulario">
+            </p>
+
+            <button><a id="boton" href="index.html">Volver a pagina principal</a></button>
+
+</form>
+
+</body>
+</html>
